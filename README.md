@@ -215,7 +215,8 @@ plt.show()
 
 **Object Detection:** The program displays the input image with bounding boxes and class labels for objects detected with confidence greater than 0.5.
 
-<img width="392" height="480" alt="image" src="https://github.com/user-attachments/assets/446fea92-5ff6-4e03-a111-40bf3accff57" />
+<img width="742" height="437" alt="image" src="https://github.com/user-attachments/assets/78984cec-2342-4e6e-adce-79efc3c96508" />
+
 
 ## Result
 
